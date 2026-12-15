@@ -79,5 +79,14 @@
    "450": "covers/panta-450.webp"
   },
   "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAgAA4BaJYwAAepmGugAAOJ9HuBaBHtqaazDfP1sESa+PXO4kH5k6oO3R49F2A3gePDKcAlRVg+t4gboOJMLGjN3JSTo/7hFMAAA"
+ },
+ "naantali": {
+  "w": 900,
+  "h": 1200,
+  "src": {
+   "900": "covers/naantali-900.webp",
+   "450": "covers/naantali-450.webp"
+  },
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoQABUAPxFysFCsJqSisAgBgCIJQBOmUABFZpjCeCTrhAAA/RrWXIczh3L8u10qdeA9jkaNLOESQzWwMA1yGKuc2FyxtssppWeiNCE0uHCsWU+YeehFzdAA"
  }
 }
